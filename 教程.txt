@@ -1,0 +1,6 @@
+1.解压unlocker压缩包，退出所有VMware后台，在Windows宿主机管理员模式运行unlocker.exe
+2.在VMware导入MacOS镜像,完成系统安装
+3.在MacOS中安装vmtools，方法：在MacOS中打开vmtools中的darwin.iso镜像。然后安装程序。
+4.添加open core引导：关机，随后在虚拟机编辑器添加一个新的小硬盘，改变此新小硬盘为第一顺位，旧系统盘作为第二顺位。开机，打开格式化新硬盘为msdos FAT格式，然后把EFI文件夹复制到这个新硬盘。关机即可完成添加引导。
+5.注意，EFI文件夹在OC镜像里。
+6.随后可以根据需求，安装opencore configurator软件，其用于编辑OC配置，进而修改虚假硬件信息。Opencore configurator也是镜像形式，文件格式为.dmg。打开就可以有安装程序。
